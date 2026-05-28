@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id = print></p>
+    <script>
+        var hr = Number(prompt("What is your hourly rate"))
+        var h =  Number(prompt("How many hours do you work in a week 1"))
+        var h2 =  Number(prompt("How many hours do you work in a week 2"))
+         var tr = Number(prompt("What is the % take rate for "))
+        
+
+        tr = tr/100
+
+        var gross = ((hr * h) + (h2 * hr))
+        var US = gross * tr
+        var net = gross - US
+
+
+
+        
+
+
+       
+        alert("Gross Pay: $" +gross+ "\nUncle Sam's Share: $" + US + "\nNet Pay: $" + net )
+        console.log("Gross Pay: $" +gross)
+        console.log("Uncle Sam's Share: $" + US)
+        console.log("Net Pay: $" + net)
+
+
+
+
+    </script>
+    
+</body>
+</html>
